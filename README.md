@@ -1,108 +1,80 @@
-# 🦠 COVID-19 Global Data Analysis Project
+# COVID-19 Global Data Analysis | Python
 
-## 📌 Project Overview
+## Project Overview
 
-This project is a beginner-friendly Python Data Analysis project that analyzes a COVID-19 global dataset. It demonstrates how to generate, clean, analyze, and visualize data using Python.
+This project demonstrates a Python data-analysis workflow using a generated COVID-19-style dataset. It includes a dataset generator, two application approaches (Object-Oriented Programming and Procedural Programming), and a Jupyter Notebook.
 
-The project includes both:
+**Data note:** The project includes generated practice data. It should not be treated as an official source of real-world COVID-19 statistics or used for public-health decisions.
 
-- Object-Oriented Programming (OOP) version
-- Procedural Programming (POP) version
+## Project Structure
 
-It also provides a dataset generator to create a realistic COVID-19 dataset automatically.
-
----
-
-## 📂 Project Structure
-
-```
-COVID19-Data-Analysis/
-│
-├── covid19_global_data.csv      # Generated dataset
-├── data_generate.py             # Dataset generator
-├── main_oop.py                  # OOP implementation
-├── main_pop.py                  # POP implementation
-├── main.ipynb                   # Jupyter Notebook
-├── requirements.txt             # Required libraries
+```text
+final-proj/
+├── covid19_global_data.csv
+├── data_generate.py
+├── main_oop.py
+├── main_pop.py
+├── main.ipynb
+├── requirements.txt
 └── README.md
 ```
 
----
+## Features
 
-## ✨ Features
+- Generate a practice dataset.
+- Load and prepare data.
+- Explore dataset information and descriptive statistics.
+- Handle missing values.
+- Perform country- and region-level analysis.
+- Explore time-based patterns and correlations.
+- Calculate dataset-based death and recovery rates.
+- Create charts and visualizations.
 
-- Generate realistic COVID-19 dataset
-- Load and preprocess data
-- Handle missing values
-- View dataset information
-- Statistical analysis
-- Country-wise analysis
-- State/Region-wise analysis
-- Time series analysis
-- Correlation analysis
-- Death & Recovery rate calculation
-- Data visualization using charts
+## Visualizations
 
----
+The project README and application describe examples such as histograms, box plots, scatter plots, correlation heatmaps, line charts, bar charts, rolling averages, and facet-grid charts.
 
-## 📊 Visualizations
+## Tools and Libraries
 
-The project generates multiple visualizations including:
-
-- Histograms
-- Box Plots
-- Scatter Plots
-- Correlation Heatmap
-- Pair Plot
-- Line Charts
-- Rolling Average
-- Bar Charts
-- ICU Heatmap
-- Facet Grid Charts
-
----
-
-## 🛠 Technologies Used
-
-- Python 3.x
-- Pandas
+- Python 3
+- pandas
 - NumPy
 - Matplotlib
 - Seaborn
+- Jupyter Notebook
 
----
+## Installation
 
-## 📦 Installation
-
-Clone the repository
-
-```bash
-git clone https://github.com/yourusername/covid19-data-analysis.git
-```
-
-Go to the project folder
+Clone the repository:
 
 ```bash
-cd covid19-data-analysis
+git clone https://github.com/parth721272-ship-it/final-proj.git
+cd final-proj
 ```
 
-Install dependencies
+Install the dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
----
+## Run the Project
 
-## ▶️ Running the Project
+### Generate or use the dataset
 
-### Object-Oriented Version
+Review `data_generate.py` and run it if you want to generate the practice dataset:
+
+```bash
+python data_generate.py
+```
+
+### Object-oriented version
 
 ```bash
 python main_oop.py
 ```
 
-### Procedural Version
+### Procedural version
 
 ```bash
 python main_pop.py
@@ -114,75 +86,20 @@ python main_pop.py
 jupyter notebook main.ipynb
 ```
 
----
+## Learning Outcomes
 
-## 📋 Menu Options
+- Data loading and preparation
+- Missing-value handling
+- Exploratory data analysis
+- Descriptive and statistical analysis
+- Data visualization
+- Python functions and classes
+- Procedural and object-oriented programming
 
-```
-1. Generate Data
-2. Load Data
-3. Basic Information
-4. Handle Missing Values
-5. Perform Complete Analysis
-6. Show Visualizations
-0. Exit
-```
+## Author
 
----
-
-## 📈 Dataset Information
-
-The generated dataset contains:
-
-- Record ID
-- Country
-- State/Region
-- Date
-- Confirmed Cases
-- Deaths
-- Recovered Cases
-- Active Cases
-- Tests Conducted
-- Vaccination Rate
-- Hospitalization Rate
-- ICU Cases
-
-The dataset also includes:
-
-- Missing values
-- Duplicate records
-
-These are intentionally added to practice data cleaning techniques.
+Parth Patel
 
 ---
 
-## 📚 Learning Outcomes
-
-This project helps beginners learn:
-
-- Data Cleaning
-- Missing Value Handling
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Python Programming
-- Object-Oriented Programming
-- Procedural Programming
-- Statistical Analysis
-
----
-
-## 👨‍💻 Author
-
-**Parth Patel**
-
----
-
-## 📄 License
-
-This project is created for educational purposes and is free to use for learning and practice.
-
----
-
-## ⭐ If you like this project
-
-Give this repository a ⭐ on GitHub and feel free to contribute.
+This repository is an educational project for practising Python data analysis. Validate calculations and data assumptions before interpreting any generated output.
