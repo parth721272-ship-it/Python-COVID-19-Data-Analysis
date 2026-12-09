@@ -9,7 +9,7 @@ This project demonstrates a Python data-analysis workflow using a generated COVI
 ## Project Structure
 
 ```text
-final-proj/
+Python-COVID-19-Data-Analysis/
 ├── covid19_global_data.csv
 ├── data_generate.py
 ├── main_oop.py
@@ -48,8 +48,8 @@ The project README and application describe examples such as histograms, box plo
 Clone the repository:
 
 ```bash
-git clone https://github.com/parth721272-ship-it/final-proj.git
-cd final-proj
+git clone https://github.com/parth721272-ship-it/Python-COVID-19-Data-Analysis.git
+cd Python-COVID-19-Data-Analysis
 ```
 
 Install the dependencies:
